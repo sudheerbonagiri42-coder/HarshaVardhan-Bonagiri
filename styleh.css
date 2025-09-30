@@ -1,0 +1,94 @@
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: #ff914d;
+  color: white;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin: 2rem auto;
+  gap: 10px;
+}
+
+#ingredientInput {
+  padding: 10px;
+  width: 300px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+#searchBtn {
+  background: #ff914d;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#searchBtn:hover {
+  background: #e67e22;
+}
+
+.recipes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.recipe-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.recipe-content {
+  padding: 1rem;
+}
+
+.recipe-content h3 {
+  margin-bottom: 0.5rem;
+}
+
+.recipe-content a {
+  text-decoration: none;
+  color: #ff914d;
+  font-weight: bold;
+}
